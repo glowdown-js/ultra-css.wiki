@@ -1,0 +1,94 @@
+= ❓ Frequently Asked Questions =
+
+== General ==
+
+=== Q: What is Ultra CSS? ===
+A: Ultra CSS is a classless CSS framework with glassmorphism, dark/light mode, and styling for all HTML elements.
+
+=== Q: Do I need to add classes to my HTML? ===
+A: No! Ultra CSS is classless. It styles semantic HTML elements automatically.
+
+=== Q: Does it work without JavaScript? ===
+A: Yes! Ultra CSS is pure CSS. The theme toggle buttons use JavaScript but the framework itself doesn't require it.
+
+=== Q: How big is it? ===
+A: ~15KB minified, ~30KB uncompressed.
+
+== Installation ==
+
+=== Q: How do I install Ultra CSS? ===
+A: Add the CDN link to your HTML:
+{{{
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css/ultra.css">
+}}}
+
+=== Q: Can I download it? ===
+A: Yes! Download from [[https://github.com/glowdown-js/ultra-css/releases|GitHub Releases]].
+
+=== Q: Is there a minified version? ===
+A: Yes, use `ultra.min.css` instead of `ultra.css`.
+
+== Theming ==
+
+=== Q: How do I switch to dark mode? ===
+A: Add `data-theme="dark"` to the `<html>` element:
+{{{
+<html data-theme="dark">
+}}}
+
+=== Q: Can I create custom themes? ===
+A: Yes! Override the CSS variables in your own stylesheet.
+
+=== Q: Does it support system preference? ===
+A: Yes, use `prefers-color-scheme` media query in your own CSS.
+
+== Compatibility ==
+
+=== Q: Which browsers are supported? ===
+A: Chrome 80+, Firefox 75+, Safari 13.1+, Edge 80+, iOS Safari 13.4+, Android Chrome 80+.
+
+=== Q: Does it work on mobile? ===
+A: Yes! Ultra CSS is fully responsive.
+
+=== Q: Is it accessible? ===
+A: Yes! It's ARIA-friendly, keyboard navigable, and screen reader ready.
+
+== Customization ==
+
+=== Q: Can I override the styles? ===
+A: Yes! Add your own CSS after the framework to override any styles.
+
+=== Q: How do I change the accent color? ===
+A: Override the `--accent` variable:
+{{{
+:root {
+    --accent: #7c3aed;
+}
+}}}
+
+=== Q: How do I change the border radius? ===
+A: Override the `--radius` variable:
+{{{
+:root {
+    --radius: 12px;
+}
+}}}
+
+== Troubleshooting ==
+
+=== Q: My styles aren't loading! ===
+A: Check that the CDN link is correct and your internet connection is working.
+
+=== Q: The theme toggle isn't working! ===
+A: Make sure JavaScript is enabled and you're using the correct `onclick` code.
+
+=== Q: Some elements look different! ===
+A: You may have conflicting CSS. Try loading Ultra CSS after other stylesheets.
+
+== Contributing ==
+
+=== Q: How can I contribute? ===
+A: See the [[Contributing]] page for details.
+
+=== Q: What's the license? ===
+A: Apache 2.0 — See the [[License]] page.
