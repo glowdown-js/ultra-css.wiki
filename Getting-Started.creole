@@ -1,0 +1,58 @@
+= 🚀 Getting Started with Ultra CSS =
+
+== Quick Start ==
+
+=== Via CDN ===
+Add this to your HTML `<head>`:
+
+{{{
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css/ultra.css">
+}}}
+
+=== Versioned CDN (Recommended) ===
+{{{
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css@v1.0.0/ultra.css">
+}}}
+
+=== Minified Version ===
+{{{
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css/ultra.min.css">
+}}}
+
+== Basic Template ==
+{{{
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Site</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css/ultra.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Site</h1>
+        <p>This uses the Ultra CSS framework!</p>
+    </header>
+    
+    <section>
+        <h2>About</h2>
+        <p>Everything is styled automatically. No classes needed!</p>
+        <button data-variant="primary">Get Started</button>
+    </section>
+    
+    <footer>
+        <p>© 2025 My Site</p>
+    </footer>
+</body>
+</html>
+}}}
+
+== Direct Download ==
+You can also download the latest release from:
+  * [[https://github.com/glowdown-js/ultra-css/releases|GitHub Releases]]
+
+== Clone Repository ==
+{{{
+git clone https://github.com/glowdown-js/ultra-css.git
+}}}
