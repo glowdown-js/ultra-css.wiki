@@ -1,0 +1,105 @@
+= 🌓 Theming =
+
+Ultra CSS supports dark/light mode via the `data-theme` attribute.
+
+== How It Works ==
+
+=== Light Mode (Default) ===
+{{{
+<html>
+}}}
+
+=== Dark Mode ===
+{{{
+<html data-theme="dark">
+}}}
+
+=== Explicit Light Mode ===
+{{{
+<html data-theme="light">
+}}}
+
+== Theme Toggle Buttons ==
+
+=== Simple Toggle ===
+{{{
+<div class="theme-toggle-area">
+    <span>🌓 Theme</span>
+    <button onclick="document.documentElement.setAttribute('data-theme','light')">☀️ Light</button>
+    <button onclick="document.documentElement.setAttribute('data-theme','dark')">🌙 Dark</button>
+    <button onclick="document.documentElement.removeAttribute('data-theme')">↺ Reset</button>
+</div>
+}}}
+
+== JavaScript Toggle ==
+
+=== Toggle Function ===
+{{{
+function toggleTheme() {
+    const html = document.documentElement;
+    if (html.getAttribute('data-theme') === 'dark') {
+        html.removeAttribute('data-theme');
+    } else {
+        html.setAttribute('data-theme', 'dark');
+    }
+}
+}}}
+
+=== Save User Preference ===
+{{{
+function setTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+}
+
+// Load saved preference
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme) {
+    document.documentElement.setAttribute('data-theme', savedTheme);
+}
+}}}
+
+== CSS Variables ==
+
+=== Light Theme Variables ===
+{{{
+:root {
+    --bg-page: #f4f6fa;
+    --bg-surface: rgba(255, 255, 255, 0.65);
+    --bg-glass: rgba(255, 255, 255, 0.28);
+    --text-primary: #0b1a2f;
+    --text-secondary: #1f3a5f;
+    --accent: #3b7cff;
+    --radius: 20px;
+}
+}}}
+
+=== Dark Theme Variables ===
+{{{
+[data-theme="dark"] {
+    --bg-page: #0e141f;
+    --bg-surface: rgba(26, 35, 50, 0.7);
+    --bg-glass: rgba(255, 255, 255, 0.06);
+    --text-primary: #eef3fc;
+    --text-secondary: #b6cbe5;
+    --accent: #6b9aff;
+}
+}}}
+
+== Customization ==
+
+=== Override Variables ===
+{{{
+/* Custom light theme */
+:root {
+    --bg-page: #f0f4f8;
+    --accent: #7c3aed;
+    --radius: 16px;
+}
+
+/* Custom dark theme */
+[data-theme="dark"] {
+    --bg-page: #0a0f1a;
+    --accent: #8b5cf6;
+}
+}}}
