@@ -1,0 +1,32 @@
+= 🚀 Ultra CSS Framework =
+
+Welcome to the **Ultra CSS** wiki!
+
+Ultra CSS is a classless CSS framework with glassmorphism, dark/light mode, and 2000+ lines of pure CSS.
+
+== Quick Links ==
+  * [[Getting Started]]
+  * [[All Elements]]
+  * [[Components]]
+  * [[Theming]]
+  * [[Examples]]
+  * [[Contributing]]
+  * [[FAQ]]
+
+== Features ==
+  * **Classless** — Works with semantic HTML, no classes needed
+  * **Glassmorphism** — Beautiful glass effects on cards, buttons & inputs
+  * **Dark/Light Mode** — User-managed theme switching via `data-theme`
+  * **2000+ Lines** — Comprehensive styling for ALL HTML elements
+  * **Fully Responsive** — Works on all devices
+  * **Accessible** — ARIA-friendly, keyboard navigable
+  * **No JavaScript Required** — Pure CSS framework
+
+== CDN Links ==
+{{{
+https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css/ultra.css
+https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css/ultra.min.css
+}}}
+
+== License ==
+Apache 2.0 — See [[License]] for details.
