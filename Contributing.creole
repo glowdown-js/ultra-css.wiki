@@ -1,0 +1,76 @@
+= 🤝 Contributing to Ultra CSS =
+
+We welcome contributions! Here's how you can help.
+
+== Ways to Contribute ==
+  * Report bugs
+  * Suggest features
+  * Improve documentation
+  * Submit pull requests
+  * Spread the word
+
+== Reporting Issues ==
+
+=== Bug Reports ===
+When reporting bugs, please include:
+  * Browser and version
+  * Steps to reproduce
+  * Expected behavior
+  * Actual behavior
+  * Screenshots (if applicable)
+
+=== Feature Requests ===
+For feature requests, please include:
+  * Clear description of the feature
+  * Use case or motivation
+  * Any examples or mockups
+
+== Submitting Pull Requests ==
+
+=== Step-by-Step ===
+  1. Fork the repository
+  2. Create your feature branch
+{{{
+git checkout -b feature/amazing-feature
+}}}
+  3. Commit your changes
+{{{
+git commit -m 'Add amazing feature'
+}}}
+  4. Push to the branch
+{{{
+git push origin feature/amazing-feature
+}}}
+  5. Open a Pull Request
+
+== Development Setup ==
+
+=== Clone the Repository ===
+{{{
+git clone https://github.com/glowdown-js/ultra-css.git
+cd ultra-css
+}}}
+
+=== Make Changes ===
+  * Edit `ultra.css` directly
+  * Test your changes in multiple browsers
+  * Keep selector specificity low
+
+=== Testing ===
+  * Test in Chrome, Firefox, Safari, Edge
+  * Test on mobile and desktop
+  * Test dark and light modes
+  * Test with screen readers (optional)
+
+== Style Guide ==
+  * Use 2 spaces for indentation
+  * Write clear comments
+  * Keep selector specificity low
+  * Test in multiple browsers
+  * Follow the existing style
+
+== Code of Conduct ==
+Please be respectful and inclusive. We aim to create a welcoming community for everyone.
+
+== License ==
+By contributing, you agree that your contributions will be licensed under the Apache 2.0 License.
