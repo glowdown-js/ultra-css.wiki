@@ -29,4 +29,4 @@ https://cdn.jsdelivr.net/gh/glowdown-js/ultra-css/ultra.min.css
 }}}
 
 == License ==
-Apache 2.0 — See [[License]] for details.
+Apache 2.0 — See [[LICENSE]] for details.
